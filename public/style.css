@@ -1,0 +1,149 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+/* Contenedor principal */
+main {
+  background: #020617;
+  width: 100%;
+  max-width: 600px;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 1.8rem;
+}
+
+/* Formulario */
+.form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.form input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.form input[type="number"] {
+  max-width: 90px;
+}
+
+/* Botón añadir */
+.form button {
+  background: #22c55e;
+  color: #022c22;
+  border: none;
+  padding: 0 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.form button:hover {
+  background: #16a34a;
+}
+
+/* Lista */
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Tarjeta película */
+li {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+/* Texto película */
+li strong {
+  font-size: 1.05rem;
+}
+
+/* Botones dentro de la tarjeta */
+li button {
+  margin-top: 8px;
+  margin-right: 6px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Botón marcar vista */
+li button:first-of-type {
+  background: #38bdf8;
+  color: #082f49;
+}
+
+/* Botón eliminar */
+li button:last-of-type {
+  background: #ef4444;
+  color: #450a0a;
+}
+
+/* Input nota */
+li input[type="number"] {
+  margin-top: 8px;
+  width: 60px;
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.8rem;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .form {
+    flex-direction: column;
+  }
+
+  .form input[type="number"] {
+    max-width: 100%;
+  }
+}
+
+.nota-input {
+  margin-top: 8px;
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+  width: 100px;
+  font-size: 0.85rem;
+}
+
+li p {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: #fde68a;
+}
